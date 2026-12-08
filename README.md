@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**rafael-marquart/rafael-marquart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at UPM (São Paulo, Brazil), interested in connecting hardware and software, from ESP32 projects to web applications.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Languages:** C, Python, Java, JavaScript, TypeScript, SQL
+- **Web:** HTML, CSS, React, Prisma, REST APIs, deployment
+- **Hardware:** ESP32, electrical installations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Achievements
+- 🥇 1st place, Teknikao Hackathon (2026)
+- 🥈 2nd place, Ford Hackathon (2025)
+
+## 🚀 Projects
+- **NFL Player Trajectory Prediction:** data analysis project
+- **Acessa Vagas:**  a platform that matches candidates accessibility needs with job openings.
+
+## 📫 Contact
+[LinkedIn](www.linkedin.com/in/rafael-fontes-marquart-0785b0367) · [Email](rafaelfmarquart@gmail.com)
